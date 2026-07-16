@@ -236,7 +236,7 @@ return (
         </p>
 
         <p>
-          <strong>info@hakeemx.com</strong>
+          <strong>majidalichoudry@hotmail.com</strong>
         </p>
 
       </div>

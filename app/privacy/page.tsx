@@ -188,7 +188,7 @@ export default function PrivacyPage() {
             <h2>12. Contact</h2>
             <p>
               For privacy-related inquiries, or to exercise any of the rights described above, email us at{' '}
-              <strong>info@hakeemx.com</strong>.
+              <strong>majidalichoudry@hotmail.com</strong>.
             </p>
           </div>
         </div>
